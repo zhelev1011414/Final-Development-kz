@@ -1,0 +1,110 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ff9f43;
+    height: 100vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 450px;
+    margin: 0;
+}
+
+.container {
+    background-color: #ffb86b;
+    padding: 25px;
+    width: 300px;
+    border-radius: 15px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.input_Group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: white;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    background-color: #ff7a3d;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.secondaryBtn {
+    background: none;
+    border: none;
+    color: white;
+    text-decoration: underline;
+    margin-top: 12px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Chat page additions */
+
+.chat-container {
+    background-color: #ffb86b;
+    width: 80vw;
+    height: 80vh;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+
+#chatBox {
+    flex: 1;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    overflow-y: auto;
+    margin-bottom: 10px;
+}
+
+.chat-input {
+    display: flex;
+    gap: 10px;
+    align-items: stretch;
+}
+
+.chat-input textarea {
+    flex: 1;
+    min-height: 90px;
+    padding: 12px;
+    border-radius: 15px;
+    border: none;
+    font-size: 14px;
+    resize: none;
+}
+
+.chat-input button {
+    width: auto;
+    padding: 10px 25px;
+    border-radius: 20px;
+}
+
+

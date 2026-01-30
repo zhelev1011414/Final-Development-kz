@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collab Education - Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Collab Education</h1>
+
+        <form id="loginForm">
+            <div class="input_Group">
+                <label for="username">Username</label>
+                <input id="username" type="text" required>
+            </div>
+
+            <div class="input_Group">
+                <label for="password">Password</label>
+                <input id="password" type="password" required>
+            </div>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <button class="secondaryBtn" id="createAccountBtn">Create Account</button>
+    </div>
+
+    <script>
+        const usernameInput = document.getElementById("username");
+        const passwordInput = document.getElementById("password");
+
+        document.getElementById("loginForm").addEventListener("submit", async (e) => {
+            e.preventDefault();
+
+            const response = await fetch("/login", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    username: usernameInput.value,
+                    password: passwordInput.value
+                })
+            });
+
+            const data = await response.json();
+
+            if (data.success) {
+                window.location.href = "/chat";
+            } else {
+                alert(data.message);
+            }
+        });
+
+        document.getElementById("createAccountBtn").addEventListener("click", async () => {
+            const response = await fetch("/create-account", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    username: usernameInput.value,
+                    password: passwordInput.value
+                })
+            });
+
+            const data = await response.json();
+
+            if (data.success) {
+                alert("Account created");
+            } else {
+                alert(data.message);
+            }
+        });
+    </script>
+
+</body>
+</html>

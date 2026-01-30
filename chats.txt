@@ -1,0 +1,5 @@
+general|General Chat|system
+maths|Maths Homework|system
+science|Science Help|system
+cs|Computer Science|system
+cs1124124|cs1124124|abdul

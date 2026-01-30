@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+# Databases / uploads
+*.sqlite
+*.db
+uploaded_files/
+
+# OS
+.DS_Store
